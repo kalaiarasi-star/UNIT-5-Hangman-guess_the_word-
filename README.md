@@ -1,0 +1,1 @@
+A Hangman game developed in Python where the player guesses a hidden word by entering letters within limited attempts. The program uses loops and conditional statements to check guesses and update the word display until the player wins or loses.
